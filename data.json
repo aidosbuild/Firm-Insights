@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T16:32:16.778Z",
-  "lastCheckedAt": "2026-12-02T16:35:19.460Z",
-  "recordCount": 228,
+  "generatedAt": "2026-12-03T04:33:50.835Z",
+  "lastCheckedAt": "2026-12-03T04:33:50.835Z",
+  "recordCount": 232,
   "firms": [
     {
       "name": "Addisons",
@@ -14,7 +14,7 @@
       "sourceUrl": "https://addisons.com/insights/",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-02T16:32:38.542Z",
+      "lastOkAt": "2026-12-03T04:31:10.068Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -308,7 +308,7 @@
       "sourceUrl": "https://www.allens.com.au/insights-news/",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-02T16:32:38.542Z",
+      "lastOkAt": "2026-12-03T04:31:10.068Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -566,7 +566,7 @@
       "sourceUrl": "https://www.mallesons.com/au/en/insights/latest-thinking.html?page=1",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-02T16:32:38.542Z",
+      "lastOkAt": "2026-12-03T04:31:10.068Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -764,7 +764,7 @@
       "sourceUrl": "https://www.gtlaw.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-02T16:32:38.542Z",
+      "lastOkAt": "2026-12-03T04:31:10.068Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -1278,7 +1278,7 @@
       "sourceUrl": "https://www.claytonutz.com/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-02T16:32:38.542Z",
+      "lastOkAt": "2026-12-03T04:31:10.068Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -1689,7 +1689,7 @@
       "sourceUrl": "https://www.ashurstperkinscoie.com/en/insights/all-insights/",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-02T16:32:38.542Z",
+      "lastOkAt": "2026-12-03T04:31:10.068Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -2072,7 +2072,7 @@
       "sourceUrl": "https://www.bakermckenzie.com/en/insight",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-02T16:32:38.542Z",
+      "lastOkAt": "2026-12-03T04:31:10.068Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -2238,7 +2238,7 @@
       "sourceUrl": "https://www.twobirds.com/en/insights",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-02T16:32:38.542Z",
+      "lastOkAt": "2026-12-03T04:31:10.068Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -2556,7 +2556,7 @@
       "sourceUrl": "https://www.gadens.com/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-02T16:32:38.542Z",
+      "lastOkAt": "2026-12-03T04:31:10.068Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -3041,7 +3041,7 @@
       "sourceUrl": "https://www.corrs.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-02T16:32:38.542Z",
+      "lastOkAt": "2026-12-03T04:31:10.068Z",
       "keptPrevious": false,
       "lastError": "insights page: HTTP 403",
       "records": [
@@ -3169,7 +3169,7 @@
       "sourceUrl": "https://www.dentons.com/en/insights?Filters=%26regionid%3D5CFDCB74SYDNE",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-02T16:32:38.542Z",
+      "lastOkAt": "2026-12-03T04:31:10.068Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -3261,10 +3261,64 @@
       "sourceUrl": "https://www.maddocks.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-02T16:32:38.542Z",
+      "lastOkAt": "2026-12-03T04:31:10.068Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
+        {
+          "firm": "Maddocks",
+          "title": "Watchdog Recap 2026: Cases and developments that shaped 2026",
+          "permalink": "https://www.maddocks.com.au/insights/cases-and-developments-that-shaped-2026",
+          "dateISO": "2026-12-03",
+          "dateText": "3 December 2026",
+          "month": "December 2026",
+          "year": 2026,
+          "topic": "Competition & Consumer",
+          "topics": [
+            "Competition & Consumer"
+          ],
+          "teaser": "Chapter 2 examines the activities that shaped the year, and what each says about a regulator growing in confidence.",
+          "summary": "",
+          "bullets": [],
+          "overridden": false,
+          "notes": ""
+        },
+        {
+          "firm": "Maddocks",
+          "title": "Watchdog Recap 2026: the ACCC's 2026 priorities – what's happened?",
+          "permalink": "https://www.maddocks.com.au/insights/watchdog-recap-2026-the-acccs-2026-priorities-whats-happended",
+          "dateISO": "2026-12-03",
+          "dateText": "3 December 2026",
+          "month": "December 2026",
+          "year": 2026,
+          "topic": "ACCC",
+          "topics": [
+            "ACCC"
+          ],
+          "teaser": "Chapter 1 reviews the ACCC’s 2026 performance against its stated priorities and how our predictions faired.",
+          "summary": "",
+          "bullets": [],
+          "overridden": false,
+          "notes": ""
+        },
+        {
+          "firm": "Maddocks",
+          "title": "Watchdog Recap 2026: What’s ahead – looking to 2027",
+          "permalink": "https://www.maddocks.com.au/insights/watchdog-recap-2026-whats-ahead-looking-to-2027",
+          "dateISO": "2026-12-03",
+          "dateText": "3 December 2026",
+          "month": "December 2026",
+          "year": 2026,
+          "topic": "ACCC",
+          "topics": [
+            "ACCC"
+          ],
+          "teaser": "Chapter 3: If 2026 was the year the ACCC tested its existing powers, 2027 will be the year it puts its new ones to work.",
+          "summary": "",
+          "bullets": [],
+          "overridden": false,
+          "notes": ""
+        },
         {
           "firm": "Maddocks",
           "title": "When trespass meats IP: the High Court’s decision in Farm Transparency International v The Game Meats Company",
@@ -4153,7 +4207,7 @@
       "sourceUrl": "https://hallandwilcox.com.au/news/?service=15647",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-02T16:32:38.542Z",
+      "lastOkAt": "2026-12-03T04:31:10.068Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -4280,7 +4334,7 @@
       "sourceUrl": "https://mk.com.au/news-insights/?expertise=competition-and-consumer",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-02T16:32:38.542Z",
+      "lastOkAt": "2026-12-03T04:31:10.068Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -4412,10 +4466,28 @@
       "sourceUrl": "https://www.millsoakley.com.au/recent-insights/",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-02T16:32:38.542Z",
+      "lastOkAt": "2026-12-03T04:31:10.068Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
+        {
+          "firm": "Mills Oakley",
+          "title": "The Restructure Afterparty: A Practical Guide to Post-Completion Clean-Up",
+          "permalink": "https://www.millsoakley.com.au/insights/the-restructure-afterparty-a-practical-guide-to-post-completion-clean-up/",
+          "dateISO": "2026-12-03",
+          "dateText": "3 December 2026",
+          "month": "December 2026",
+          "year": 2026,
+          "topic": "Mergers",
+          "topics": [
+            "Mergers"
+          ],
+          "teaser": "When a not-for-profit organisation restructures, whether through a merger, asset transfer or ‘conversion’ to a different legal structure, it is easy to think the work is finished once the key documents have been signed.",
+          "summary": "",
+          "bullets": [],
+          "overridden": false,
+          "notes": ""
+        },
         {
           "firm": "Mills Oakley",
           "title": "The ACCC's new merger regime at six months: what mid-market buyers need to know",
