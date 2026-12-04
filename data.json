@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T04:33:50.835Z",
-  "lastCheckedAt": "2026-12-03T20:51:13.388Z",
-  "recordCount": 232,
+  "generatedAt": "2026-12-04T05:44:06.859Z",
+  "lastCheckedAt": "2026-12-04T05:44:06.859Z",
+  "recordCount": 233,
   "firms": [
     {
       "name": "Addisons",
@@ -14,7 +14,7 @@
       "sourceUrl": "https://addisons.com/insights/",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-03T20:48:30.834Z",
+      "lastOkAt": "2026-12-04T05:41:28.665Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -308,7 +308,7 @@
       "sourceUrl": "https://www.allens.com.au/insights-news/",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-03T20:48:30.834Z",
+      "lastOkAt": "2026-12-04T05:41:28.665Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -566,7 +566,7 @@
       "sourceUrl": "https://www.mallesons.com/au/en/insights/latest-thinking.html?page=1",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-03T20:48:30.834Z",
+      "lastOkAt": "2026-12-04T05:41:28.665Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -764,7 +764,7 @@
       "sourceUrl": "https://www.gtlaw.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-03T20:48:30.834Z",
+      "lastOkAt": "2026-12-04T05:41:28.665Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -1278,7 +1278,7 @@
       "sourceUrl": "https://www.claytonutz.com/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-03T20:48:30.834Z",
+      "lastOkAt": "2026-12-04T05:41:28.665Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -1689,7 +1689,7 @@
       "sourceUrl": "https://www.ashurstperkinscoie.com/en/insights/all-insights/",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-03T20:48:30.834Z",
+      "lastOkAt": "2026-12-04T05:41:28.665Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -2072,7 +2072,7 @@
       "sourceUrl": "https://www.bakermckenzie.com/en/insight",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-03T20:48:30.834Z",
+      "lastOkAt": "2026-12-04T05:41:28.665Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -2238,10 +2238,29 @@
       "sourceUrl": "https://www.twobirds.com/en/insights",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-03T20:48:30.834Z",
+      "lastOkAt": "2026-12-04T05:41:28.665Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
+        {
+          "firm": "Bird & Bird",
+          "title": "“You win some, you lose more”: ACCC kicks BetMakers acquisition to Phase 2",
+          "permalink": "https://www.twobirds.com/en/insights/2026/australia/you-win-some,-you-lose-more-accc-kicks-betmakers-acquisition-to-phase-2",
+          "dateISO": "2026-12-04",
+          "dateText": "4 December 2026",
+          "month": "December 2026",
+          "year": 2026,
+          "topic": "Competition, ACCC",
+          "topics": [
+            "Competition",
+            "ACCC"
+          ],
+          "teaser": "",
+          "summary": "",
+          "bullets": [],
+          "overridden": false,
+          "notes": ""
+        },
         {
           "firm": "Bird & Bird",
           "title": "Australia: Important changes to new merger regime",
@@ -2556,7 +2575,7 @@
       "sourceUrl": "https://www.gadens.com/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-03T20:48:30.834Z",
+      "lastOkAt": "2026-12-04T05:41:28.665Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -3041,7 +3060,7 @@
       "sourceUrl": "https://www.corrs.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-03T20:48:30.834Z",
+      "lastOkAt": "2026-12-04T05:41:28.665Z",
       "keptPrevious": false,
       "lastError": "insights page: HTTP 403",
       "records": [
@@ -3169,7 +3188,7 @@
       "sourceUrl": "https://www.dentons.com/en/insights?Filters=%26regionid%3D5CFDCB74SYDNE",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-03T20:48:30.834Z",
+      "lastOkAt": "2026-12-04T05:41:28.665Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -3261,7 +3280,7 @@
       "sourceUrl": "https://www.maddocks.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-03T20:48:30.834Z",
+      "lastOkAt": "2026-12-04T05:41:28.665Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -4207,7 +4226,7 @@
       "sourceUrl": "https://hallandwilcox.com.au/news/?service=15647",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-03T20:48:30.834Z",
+      "lastOkAt": "2026-12-04T05:41:28.665Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -4334,7 +4353,7 @@
       "sourceUrl": "https://mk.com.au/news-insights/?expertise=competition-and-consumer",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-03T20:48:30.834Z",
+      "lastOkAt": "2026-12-04T05:41:28.665Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -4466,7 +4485,7 @@
       "sourceUrl": "https://www.millsoakley.com.au/recent-insights/",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-03T20:48:30.834Z",
+      "lastOkAt": "2026-12-04T05:41:28.665Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
