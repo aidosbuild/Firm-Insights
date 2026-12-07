@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T02:02:09.541Z",
-  "lastCheckedAt": "2026-12-06T21:10:23.299Z",
-  "recordCount": 233,
+  "generatedAt": "2026-12-07T02:14:25.660Z",
+  "lastCheckedAt": "2026-12-07T02:14:25.660Z",
+  "recordCount": 234,
   "firms": [
     {
       "name": "Addisons",
@@ -14,7 +14,7 @@
       "sourceUrl": "https://addisons.com/insights/",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-06T21:07:56.565Z",
+      "lastOkAt": "2026-12-07T02:11:25.016Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -308,7 +308,7 @@
       "sourceUrl": "https://www.allens.com.au/insights-news/",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-06T21:07:56.565Z",
+      "lastOkAt": "2026-12-07T02:11:25.016Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -566,7 +566,7 @@
       "sourceUrl": "https://www.mallesons.com/au/en/insights/latest-thinking.html?page=1",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-06T21:07:56.565Z",
+      "lastOkAt": "2026-12-07T02:11:25.016Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -764,7 +764,7 @@
       "sourceUrl": "https://www.gtlaw.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-06T21:07:56.565Z",
+      "lastOkAt": "2026-12-07T02:11:25.016Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -1278,7 +1278,7 @@
       "sourceUrl": "https://www.claytonutz.com/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-06T21:07:56.565Z",
+      "lastOkAt": "2026-12-07T02:11:25.016Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -1689,7 +1689,7 @@
       "sourceUrl": "https://www.ashurstperkinscoie.com/en/insights/all-insights/",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-06T21:07:56.565Z",
+      "lastOkAt": "2026-12-07T02:11:25.016Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -2072,7 +2072,7 @@
       "sourceUrl": "https://www.bakermckenzie.com/en/insight",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-06T21:07:56.565Z",
+      "lastOkAt": "2026-12-07T02:11:25.016Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -2238,10 +2238,28 @@
       "sourceUrl": "https://www.twobirds.com/en/insights",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-06T21:07:56.565Z",
+      "lastOkAt": "2026-12-07T02:11:25.016Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
+        {
+          "firm": "Bird & Bird",
+          "title": "Woolworths’ “Prices Dropped”: Misleading Savings Were the Trick",
+          "permalink": "https://www.twobirds.com/en/insights/2026/australia/woolworths-prices-dropped-misleading-savings-were-the-trick",
+          "dateISO": "2026-12-07",
+          "dateText": "7 December 2026",
+          "month": "December 2026",
+          "year": 2026,
+          "topic": "Competition",
+          "topics": [
+            "Competition"
+          ],
+          "teaser": "",
+          "summary": "",
+          "bullets": [],
+          "overridden": false,
+          "notes": ""
+        },
         {
           "firm": "Bird & Bird",
           "title": "“You win some, you lose more”: ACCC kicks BetMakers acquisition to Phase 2",
@@ -2575,7 +2593,7 @@
       "sourceUrl": "https://www.gadens.com/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-06T21:07:56.565Z",
+      "lastOkAt": "2026-12-07T02:11:25.016Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -3060,9 +3078,9 @@
       "sourceUrl": "https://www.corrs.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-06T21:07:56.565Z",
+      "lastOkAt": "2026-12-07T02:11:25.016Z",
       "keptPrevious": false,
-      "lastError": null,
+      "lastError": "insights page: HTTP 403",
       "records": [
         {
           "firm": "Corrs Chambers Westgarth",
@@ -3188,7 +3206,7 @@
       "sourceUrl": "https://www.dentons.com/en/insights?Filters=%26regionid%3D5CFDCB74SYDNE",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-06T21:07:56.565Z",
+      "lastOkAt": "2026-12-07T02:11:25.016Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -3280,7 +3298,7 @@
       "sourceUrl": "https://www.maddocks.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-06T21:07:56.565Z",
+      "lastOkAt": "2026-12-07T02:11:25.016Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -4226,7 +4244,7 @@
       "sourceUrl": "https://hallandwilcox.com.au/news/?service=15647",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-06T21:07:56.565Z",
+      "lastOkAt": "2026-12-07T02:11:25.016Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -4353,7 +4371,7 @@
       "sourceUrl": "https://mk.com.au/news-insights/?expertise=competition-and-consumer",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-06T21:07:56.565Z",
+      "lastOkAt": "2026-12-07T02:11:25.016Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -4485,9 +4503,9 @@
       "sourceUrl": "https://www.millsoakley.com.au/recent-insights/",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-06T14:07:40.323Z",
-      "keptPrevious": true,
-      "lastError": "practice feed: Unexpected token '<', \"<html><hea\"... is not valid JSON; recent page 1: Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "lastOkAt": "2026-12-07T02:11:25.016Z",
+      "keptPrevious": false,
+      "lastError": null,
       "records": [
         {
           "firm": "Mills Oakley",
