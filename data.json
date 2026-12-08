@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-07T02:14:25.660Z",
-  "lastCheckedAt": "2026-12-08T06:59:20.884Z",
+  "lastCheckedAt": "2026-12-08T16:12:14.948Z",
   "recordCount": 234,
   "firms": [
     {
@@ -14,7 +14,7 @@
       "sourceUrl": "https://addisons.com/insights/",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-08T06:57:03.876Z",
+      "lastOkAt": "2026-12-08T16:09:40.015Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -308,9 +308,9 @@
       "sourceUrl": "https://www.allens.com.au/insights-news/",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-08T02:49:45.723Z",
-      "keptPrevious": true,
-      "lastError": "Returned no articles; kept the previous list",
+      "lastOkAt": "2026-12-08T16:09:40.015Z",
+      "keptPrevious": false,
+      "lastError": null,
       "records": [
         {
           "firm": "Allens",
@@ -566,7 +566,7 @@
       "sourceUrl": "https://www.mallesons.com/au/en/insights/latest-thinking.html?page=1",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-08T06:57:03.876Z",
+      "lastOkAt": "2026-12-08T16:09:40.015Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -764,7 +764,7 @@
       "sourceUrl": "https://www.gtlaw.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-08T06:57:03.876Z",
+      "lastOkAt": "2026-12-08T16:09:40.015Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -1278,7 +1278,7 @@
       "sourceUrl": "https://www.claytonutz.com/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-08T06:57:03.876Z",
+      "lastOkAt": "2026-12-08T16:09:40.015Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -1689,7 +1689,7 @@
       "sourceUrl": "https://www.ashurstperkinscoie.com/en/insights/all-insights/",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-08T06:57:03.876Z",
+      "lastOkAt": "2026-12-08T16:09:40.015Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -2072,7 +2072,7 @@
       "sourceUrl": "https://www.bakermckenzie.com/en/insight",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-08T06:57:03.876Z",
+      "lastOkAt": "2026-12-08T16:09:40.015Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -2238,7 +2238,7 @@
       "sourceUrl": "https://www.twobirds.com/en/insights",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-08T06:57:03.876Z",
+      "lastOkAt": "2026-12-08T16:09:40.015Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -2593,7 +2593,7 @@
       "sourceUrl": "https://www.gadens.com/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-08T06:57:03.876Z",
+      "lastOkAt": "2026-12-08T16:09:40.015Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -3078,9 +3078,9 @@
       "sourceUrl": "https://www.corrs.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-08T06:57:03.876Z",
+      "lastOkAt": "2026-12-08T16:09:40.015Z",
       "keptPrevious": false,
-      "lastError": null,
+      "lastError": "insights page: HTTP 403",
       "records": [
         {
           "firm": "Corrs Chambers Westgarth",
@@ -3206,7 +3206,7 @@
       "sourceUrl": "https://www.dentons.com/en/insights?Filters=%26regionid%3D5CFDCB74SYDNE",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-08T06:57:03.876Z",
+      "lastOkAt": "2026-12-08T16:09:40.015Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -3298,7 +3298,7 @@
       "sourceUrl": "https://www.maddocks.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-08T06:57:03.876Z",
+      "lastOkAt": "2026-12-08T16:09:40.015Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -4244,7 +4244,7 @@
       "sourceUrl": "https://hallandwilcox.com.au/news/?service=15647",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-08T06:57:03.876Z",
+      "lastOkAt": "2026-12-08T16:09:40.015Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -4371,7 +4371,7 @@
       "sourceUrl": "https://mk.com.au/news-insights/?expertise=competition-and-consumer",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-08T06:57:03.876Z",
+      "lastOkAt": "2026-12-08T16:09:40.015Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -4503,9 +4503,9 @@
       "sourceUrl": "https://www.millsoakley.com.au/recent-insights/",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-08T02:49:45.723Z",
-      "keptPrevious": true,
-      "lastError": "practice feed: Unexpected token '<', \"<html><hea\"... is not valid JSON; recent page 1: Unexpected token '<', \"<html><hea\"... is not valid JSON",
+      "lastOkAt": "2026-12-08T16:09:40.015Z",
+      "keptPrevious": false,
+      "lastError": null,
       "records": [
         {
           "firm": "Mills Oakley",
