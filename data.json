@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T09:11:16.971Z",
-  "lastCheckedAt": "2026-12-21T00:06:15.592Z",
-  "recordCount": 233,
+  "generatedAt": "2026-12-21T12:35:10.466Z",
+  "lastCheckedAt": "2026-12-21T12:35:10.466Z",
+  "recordCount": 236,
   "firms": [
     {
       "name": "Addisons",
@@ -14,10 +14,47 @@
       "sourceUrl": "https://addisons.com/insights/",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-21T00:03:14.493Z",
+      "lastOkAt": "2026-12-21T12:32:19.364Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
+        {
+          "firm": "Addisons",
+          "title": "Australia’s new unfair trading rules: Is your website ready?",
+          "permalink": "https://addisons.com/article/australias-new-unfair-trading-rules-is-your-website-ready/",
+          "dateISO": "2026-12-21",
+          "dateText": "21 December 2026",
+          "month": "December 2026",
+          "year": 2026,
+          "topic": "Unfair Trading",
+          "topics": [
+            "Unfair Trading"
+          ],
+          "teaser": "From 1 July 2027, Australia’s new unfair trading rules will put those everyday design choices under closer scrutiny, with a general ban on unfair trading practices and specific rules on fees and subscriptions.",
+          "summary": "",
+          "bullets": [],
+          "overridden": false,
+          "notes": ""
+        },
+        {
+          "firm": "Addisons",
+          "title": "Does your “was” price stack up? ACCC v Woolworths",
+          "permalink": "https://addisons.com/article/does-your-was-price-stack-up-accc-v-woolworths/",
+          "dateISO": "2026-12-21",
+          "dateText": "21 December 2026",
+          "month": "December 2026",
+          "year": 2026,
+          "topic": "Competition, ACCC",
+          "topics": [
+            "Competition",
+            "ACCC"
+          ],
+          "teaser": "On 4 December 2026, the Federal Court found that Woolworths' \"Prices Dropped\" tickets misled shoppers in Australian Competition and Consumer Commission v Woolworths Group Ltd [2026] FCA 1855.",
+          "summary": "",
+          "bullets": [],
+          "overridden": false,
+          "notes": ""
+        },
         {
           "firm": "Addisons",
           "title": "Control, compliance and clearance: Australia’s latest merger amendments",
@@ -308,7 +345,7 @@
       "sourceUrl": "https://www.allens.com.au/insights-news/",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-21T00:03:14.493Z",
+      "lastOkAt": "2026-12-21T12:32:19.364Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -566,7 +603,7 @@
       "sourceUrl": "https://www.mallesons.com/au/en/insights/latest-thinking.html?page=1",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-21T00:03:14.493Z",
+      "lastOkAt": "2026-12-21T12:32:19.364Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -764,10 +801,29 @@
       "sourceUrl": "https://www.gtlaw.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-21T00:03:14.493Z",
+      "lastOkAt": "2026-12-21T12:32:19.364Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
+        {
+          "firm": "Gilbert + Tobin",
+          "title": "ACCC publishes thresholds for merger filings in Australia for 2027",
+          "permalink": "https://www.gtlaw.com.au/insights/ACCC-publishes-thresholds-for-merger-filings-in-Australia-for-2027",
+          "dateISO": "2026-12-21",
+          "dateText": "21 December 2026",
+          "month": "December 2026",
+          "year": 2026,
+          "topic": "Mergers, ACCC",
+          "topics": [
+            "Mergers",
+            "ACCC"
+          ],
+          "teaser": "New indexed merger notification thresholds On 17 December 2026, the ACCC released new merger notification thresholds that will apply to acquisitions where the contract date is on or after 1 January 2027. The notification thresholds are indexed at",
+          "summary": "",
+          "bullets": [],
+          "overridden": false,
+          "notes": ""
+        },
         {
           "firm": "Gilbert + Tobin",
           "title": "AI disputes: AI in financial services – managing the risk",
@@ -1260,7 +1316,7 @@
       "sourceUrl": "https://www.claytonutz.com/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-21T00:03:14.493Z",
+      "lastOkAt": "2026-12-21T12:32:19.364Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -1672,8 +1728,8 @@
       "domestic": false,
       "manualOnly": false,
       "lastOkAt": "2026-12-21T00:03:14.493Z",
-      "keptPrevious": false,
-      "lastError": null,
+      "keptPrevious": true,
+      "lastError": "Returned no articles; kept the previous list",
       "records": [
         {
           "firm": "Ashurst",
@@ -2220,7 +2276,7 @@
       "sourceUrl": "https://www.twobirds.com/en/insights",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-21T00:03:14.493Z",
+      "lastOkAt": "2026-12-21T12:32:19.364Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -2575,7 +2631,7 @@
       "sourceUrl": "https://www.gadens.com/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-21T00:03:14.493Z",
+      "lastOkAt": "2026-12-21T12:32:19.364Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -3060,9 +3116,9 @@
       "sourceUrl": "https://www.corrs.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-21T00:03:14.493Z",
+      "lastOkAt": "2026-12-21T12:32:19.364Z",
       "keptPrevious": false,
-      "lastError": "insights page: HTTP 403",
+      "lastError": null,
       "records": [
         {
           "firm": "Corrs Chambers Westgarth",
@@ -3189,8 +3245,8 @@
       "domestic": false,
       "manualOnly": false,
       "lastOkAt": "2026-12-21T00:03:14.493Z",
-      "keptPrevious": false,
-      "lastError": null,
+      "keptPrevious": true,
+      "lastError": "Returned no articles; kept the previous list",
       "records": [
         {
           "firm": "Dentons",
@@ -3280,7 +3336,7 @@
       "sourceUrl": "https://www.maddocks.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-21T00:03:14.493Z",
+      "lastOkAt": "2026-12-21T12:32:19.364Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -4226,7 +4282,7 @@
       "sourceUrl": "https://hallandwilcox.com.au/news/?service=15647",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-21T00:03:14.493Z",
+      "lastOkAt": "2026-12-21T12:32:19.364Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -4353,7 +4409,7 @@
       "sourceUrl": "https://mk.com.au/news-insights/?expertise=competition-and-consumer",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-21T00:03:14.493Z",
+      "lastOkAt": "2026-12-21T12:32:19.364Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -4486,8 +4542,8 @@
       "domestic": true,
       "manualOnly": false,
       "lastOkAt": "2026-12-21T00:03:14.493Z",
-      "keptPrevious": false,
-      "lastError": null,
+      "keptPrevious": true,
+      "lastError": "practice feed: Unexpected token '<', \"<html><hea\"... is not valid JSON; recent page 1: Unexpected token '<', \"<html><hea\"... is not valid JSON",
       "records": [
         {
           "firm": "Mills Oakley",
