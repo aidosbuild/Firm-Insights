@@ -34,7 +34,7 @@ is included (not just keyword matches).
 | 9 | Bird & Bird | Solr JSON — Australia × competition/consumer/merger practice facets |
 | 10 | Herbert Smith Freehills Kramer | **Manual** (hard Cloudflare block that headless can't pass) |
 | 11 | Gadens | Theme AJAX → its "Competition, Consumer and Trade Law" practice + per-article JSON-LD dates |
-| 12 | Corrs Chambers Westgarth | Elastic App Search — Competition capabilities + recent insights + SSR homepage |
+| 12 | Corrs Chambers Westgarth | Elastic App Search — Competition capabilities + recent insights + SSR homepage + Competition practice page |
 | 13 | Dentons | ASMX (base64+gzip) — **Sydney** × Competition practice + Sydney keyword pass |
 | 14 | Maddocks | Headless Chromium (passes Cloudflare) → Craft listing partial for its Competition/Antitrust capability |
 | 15 | Hall & Wilcox | Craft GraphQL — its "Competition and Consumer Law" service |
