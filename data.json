@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T02:32:31.765Z",
-  "lastCheckedAt": "2026-12-22T02:32:31.765Z",
-  "recordCount": 235,
+  "generatedAt": "2026-12-22T12:24:22.048Z",
+  "lastCheckedAt": "2026-12-22T12:24:22.048Z",
+  "recordCount": 236,
   "firms": [
     {
       "name": "Addisons",
@@ -14,7 +14,7 @@
       "sourceUrl": "https://addisons.com/insights/",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-22T02:29:34.731Z",
+      "lastOkAt": "2026-12-22T12:21:32.394Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -345,7 +345,7 @@
       "sourceUrl": "https://www.allens.com.au/insights-news/",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-22T02:29:34.731Z",
+      "lastOkAt": "2026-12-22T12:21:32.394Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -603,7 +603,7 @@
       "sourceUrl": "https://www.mallesons.com/au/en/insights/latest-thinking.html?page=1",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-22T02:29:34.731Z",
+      "lastOkAt": "2026-12-22T12:21:32.394Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -801,7 +801,7 @@
       "sourceUrl": "https://www.gtlaw.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-22T02:29:34.731Z",
+      "lastOkAt": "2026-12-22T12:21:32.394Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -1316,7 +1316,7 @@
       "sourceUrl": "https://www.claytonutz.com/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-22T02:29:34.731Z",
+      "lastOkAt": "2026-12-22T12:21:32.394Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -1727,7 +1727,7 @@
       "sourceUrl": "https://www.ashurstperkinscoie.com/en/insights/all-insights/",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-22T02:29:34.731Z",
+      "lastOkAt": "2026-12-22T12:21:32.394Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -2276,7 +2276,7 @@
       "sourceUrl": "https://www.twobirds.com/en/insights",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-22T02:29:34.731Z",
+      "lastOkAt": "2026-12-22T12:21:32.394Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -2631,7 +2631,7 @@
       "sourceUrl": "https://www.gadens.com/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-22T02:29:34.731Z",
+      "lastOkAt": "2026-12-22T12:21:32.394Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -3116,7 +3116,7 @@
       "sourceUrl": "https://www.corrs.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-22T02:29:34.731Z",
+      "lastOkAt": "2026-12-22T12:21:32.394Z",
       "keptPrevious": false,
       "lastError": "insights page: HTTP 403",
       "records": [
@@ -3244,7 +3244,7 @@
       "sourceUrl": "https://www.dentons.com/en/insights?Filters=%26regionid%3D5CFDCB74SYDNE",
       "domestic": false,
       "manualOnly": false,
-      "lastOkAt": "2026-12-22T02:29:34.731Z",
+      "lastOkAt": "2026-12-22T12:21:32.394Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -3336,7 +3336,7 @@
       "sourceUrl": "https://www.maddocks.com.au/insights",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-22T02:29:34.731Z",
+      "lastOkAt": "2026-12-22T12:21:32.394Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -4282,7 +4282,7 @@
       "sourceUrl": "https://hallandwilcox.com.au/news/?service=15647",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-22T02:29:34.731Z",
+      "lastOkAt": "2026-12-22T12:21:32.394Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -4390,7 +4390,7 @@
       "sourceUrl": "https://mk.com.au/news-insights/?expertise=competition-and-consumer",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-22T02:29:34.731Z",
+      "lastOkAt": "2026-12-22T12:21:32.394Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
@@ -4522,10 +4522,29 @@
       "sourceUrl": "https://www.millsoakley.com.au/recent-insights/",
       "domestic": true,
       "manualOnly": false,
-      "lastOkAt": "2026-12-22T02:29:34.731Z",
+      "lastOkAt": "2026-12-22T12:21:32.394Z",
       "keptPrevious": false,
       "lastError": null,
       "records": [
+        {
+          "firm": "Mills Oakley",
+          "title": "Owners Corporations are not Immune from the Australian Consumer Law",
+          "permalink": "https://www.millsoakley.com.au/insights/owners-corporations-are-not-immune-from-the-australian-consumer-law/",
+          "dateISO": "2026-12-22",
+          "dateText": "22 December 2026",
+          "month": "December 2026",
+          "year": 2026,
+          "topic": "Consumer Law, Misleading Conduct",
+          "topics": [
+            "Consumer Law",
+            "Misleading Conduct"
+          ],
+          "teaser": "In Wang v Lo [2026] NSWDC 426, the NSW District Court confirmed that owners corporations may be subject to misleading or deceptive conduct provisions under the Australian Consumer Law when performing their statutory functions.",
+          "summary": "",
+          "bullets": [],
+          "overridden": false,
+          "notes": ""
+        },
         {
           "firm": "Mills Oakley",
           "title": "The Restructure Afterparty: A Practical Guide to Post-Completion Clean-Up",
